@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[47257,["/haven_frontend/_next/static/chunks/2vuqcqiwl4edn.js"],"ClientPageRoot"]
+3:I[13243,["/haven_frontend/_next/static/chunks/2vuqcqiwl4edn.js","/haven_frontend/_next/static/chunks/3fap1cxjq0g_o.js","/haven_frontend/_next/static/chunks/3tv7kw_fe0i6u.js"],"default"]
+6:I[97367,["/haven_frontend/_next/static/chunks/2vuqcqiwl4edn.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+b:I[97367,["/haven_frontend/_next/static/chunks/2vuqcqiwl4edn.js"],"ViewportBoundary"]
+c:I[97367,["/haven_frontend/_next/static/chunks/2vuqcqiwl4edn.js"],"MetadataBoundary"]
+e:I[39756,["/haven_frontend/_next/static/chunks/2vuqcqiwl4edn.js"],"default"]
+f:I[37457,["/haven_frontend/_next/static/chunks/2vuqcqiwl4edn.js"],"default"]
+a:X
+11:X
+11:C
+0:{"buildId":"qQFn_rcGA0Da45Op6avFn","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/haven_frontend/_next/static/chunks/3fap1cxjq0g_o.js","async":true}],["$","script","script-1",{"src":"/haven_frontend/_next/static/chunks/3tv7kw_fe0i6u.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$Lb",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":["$","$7",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"HAVEN — Boutique Villa Discovery Sri Lanka"}],["$","meta","1",{"name":"description","content":"Somewhere worth slowing down. Explore an editorial collection of boutique villa sanctuaries across Sri Lanka."}],["$","meta","2",{"name":"author","content":"HAVEN Curators"}],["$","meta","3",{"name":"keywords","content":"Sri Lanka boutique villas,Sri Lanka architecture,Galle villas,tropical modernism,luxury retreats"}],["$","meta","4",{"property":"og:title","content":"HAVEN — Boutique Villa Discovery Sri Lanka"}],["$","meta","5",{"property":"og:description","content":"Somewhere worth slowing down. Explore an editorial collection of boutique villa sanctuaries across Sri Lanka."}],["$","meta","6",{"property":"og:url","content":"https://0kaveennimsara0.github.io/haven_frontend/"}],["$","meta","7",{"property":"og:site_name","content":"HAVEN"}],["$","meta","8",{"property":"og:locale","content":"en_US"}],["$","meta","9",{"property":"og:image","content":"https://0kaveennimsara0.github.io/haven_frontend/images/haven-banner.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"675"}],["$","meta","12",{"property":"og:image:alt","content":"HAVEN — Boutique Villa Discovery Sri Lanka"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"HAVEN — Boutique Villa Discovery Sri Lanka"}],["$","meta","16",{"name":"twitter:description","content":"Somewhere worth slowing down. Curated luxury retreats in Sri Lanka."}],["$","meta","17",{"name":"twitter:image","content":"https://0kaveennimsara0.github.io/haven_frontend/images/haven-banner.jpg"}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@d","staleTime":"$a","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","template":["$","$Lf",null,{}]}]]}],"isPartial":"$@10","staleTime":"$a","varyParams":"$11"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+4:{}
+5:"$0:data:0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
+13:true
+a:300
+a:C
+12:0
+d:"$undefined"
+10:"$undefined"
+9:"$undefined"
