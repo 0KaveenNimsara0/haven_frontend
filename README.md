@@ -88,20 +88,33 @@ Rather than resembling a generic booking engine or OTA marketplace with aggressi
 
 The repository includes a ready-to-run GitHub Actions workflow (`.github/workflows/deploy.yml`) configured for automatic static deployment.
 
-### To publish on your GitHub Pages:
+### Deploying to GitHub Pages
 
-1. Push your commits to GitHub:
+You have two convenient options to publish to GitHub Pages:
+
+#### Option A: Direct One-Command Deploy (via `gh-pages` package)
+Run:
+```bash
+npm run deploy
+```
+This automatically compiles your static site into `out/`, creates `.nojekyll`, and pushes the bundle directly to the `gh-pages` branch on your GitHub repository.
+
+Then in your repository:
+1. Go to **Settings** &rarr; **Pages**.
+2. Under **Build and deployment** &gt; **Source**, select **Deploy from a branch**.
+3. Under **Branch**, select `gh-pages` and `/ (root)`. Click **Save**.
+4. Your site will be live immediately at:
+   **[https://0kaveennimsara0.github.io/haven_frontend/](https://0kaveennimsara0.github.io/haven_frontend/)**
+
+#### Option B: Automatic GitHub Actions (on push to `main`)
+1. Push your changes to `main`:
    ```bash
    git add .
-   git commit -m "feat: setup HAVEN boutique villa discovery with GitHub Pages deployment"
+   git commit -m "feat: updates"
    git push -u origin main
    ```
-2. Navigate to your repository on GitHub:
-   * Go to **Settings** &rarr; **Pages**.
-   * Under **Build and deployment** &gt; **Source**, select **GitHub Actions**.
-3. Trigger the workflow or push a commit. The build will output the static site to the `github-pages` environment automatically.
-4. Your site will be live at:
-   **[https://0kaveennimsara0.github.io/haven_frontend/](https://0kaveennimsara0.github.io/haven_frontend/)**
+2. In GitHub **Settings** &rarr; **Pages**, select **GitHub Actions** under Source.
+3. The included `.github/workflows/deploy.yml` workflow will automatically build and publish the site.
 
 ---
 

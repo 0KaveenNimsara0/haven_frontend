@@ -1,15 +1,11 @@
 import type { NextConfig } from "next";
 
-const isGithubActions = process.env.GITHUB_ACTIONS || false;
-let basePath = "";
-let assetPrefix = "";
+const isProductionBuild = process.env.NODE_ENV === "production";
+const repo = "haven_frontend";
 
-if (isGithubActions) {
-  // Replace with repository name if not using a custom domain
-  const repo = process.env.GITHUB_REPOSITORY?.replace(/.*?\//, "") || "haven_frontend";
-  basePath = `/${repo}`;
-  assetPrefix = `/${repo}/`;
-}
+// Use basePath and assetPrefix in production so static export works under username.github.io/haven_frontend/
+const basePath = isProductionBuild ? `/${repo}` : "";
+const assetPrefix = isProductionBuild ? `/${repo}/` : "";
 
 const nextConfig: NextConfig = {
   output: "export",
