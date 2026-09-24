@@ -38,8 +38,8 @@ export const siteConfig: ContactConfig = {
   email: "curator@haven-villas.demo",
   phone: "+94 (0) 91 224 8890",
   officeLocation: "Galle Fort & Colombo, Sri Lanka",
-  productionSiteUrl: "https://haven-villas.demo",
-  repositoryUrl: "https://github.com/example/haven-boutique-villas",
+  productionSiteUrl: "https://0kaveennimsara0.github.io/haven_frontend",
+  repositoryUrl: "https://github.com/0KaveenNimsara0/haven_frontend",
   socials: {
     instagram: "https://instagram.com",
     journal: "/about",

@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { DemoBanner } from "@/components/DemoBanner";
 import { SavedPropertiesProvider } from "@/context/SavedPropertiesContext";
+import { siteConfig } from "@/config/site";
 
 const newsreader = Newsreader({
   subsets: ["latin"],
@@ -21,6 +22,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.productionSiteUrl || "https://0kaveennimsara0.github.io/haven_frontend"),
   title: "HAVEN — Boutique Villa Discovery Sri Lanka",
   description:
     "Somewhere worth slowing down. Explore an editorial collection of boutique villa sanctuaries across Sri Lanka.",
@@ -32,6 +34,28 @@ export const metadata: Metadata = {
     "luxury retreats",
   ],
   authors: [{ name: "HAVEN Curators" }],
+  openGraph: {
+    title: "HAVEN — Boutique Villa Discovery Sri Lanka",
+    description: "Somewhere worth slowing down. Explore an editorial collection of boutique villa sanctuaries across Sri Lanka.",
+    url: siteConfig.productionSiteUrl,
+    siteName: "HAVEN",
+    images: [
+      {
+        url: "/images/haven-banner.jpg",
+        width: 1200,
+        height: 675,
+        alt: "HAVEN — Boutique Villa Discovery Sri Lanka",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "HAVEN — Boutique Villa Discovery Sri Lanka",
+    description: "Somewhere worth slowing down. Curated luxury retreats in Sri Lanka.",
+    images: ["/images/haven-banner.jpg"],
+  },
 };
 
 export default function RootLayout({
